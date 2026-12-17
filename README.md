@@ -1,7 +1,7 @@
 # Python Programming Practical Assignment
 
-- **Name:** HAMZA JAWED
-- **Roll Number:** RU-26-02339
+- **Name:** MUSKAN KUMARI
+- **Roll Number:** RU-26-02344
 
 ## Attempted Questions
 - **Unit 1:** Q1.2, Q1.3
