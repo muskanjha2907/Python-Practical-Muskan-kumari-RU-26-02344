@@ -1,4 +1,4 @@
-# Name: HAMZA JAWED | Roll No: RU-26-02339 | Unit: 2 | Question: 2.3
+# Name: MUSKAN KUMARI | Roll No: RU-26-02344 | Unit: 2 | Question: 2.3
 import math
 
 class NegativeSqrtError(Exception):

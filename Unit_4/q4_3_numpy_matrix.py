@@ -1,4 +1,4 @@
-# Name: HAMZA JAWED | Roll No: Your RU-26-02339 | Unit: 4 | Question: 4.3
+# Name: MUSKAN KUMARI | Roll No: RU-26-02344 | Unit: 4 | Question: 4.3
 import numpy as np
 
 np.random.seed(42)

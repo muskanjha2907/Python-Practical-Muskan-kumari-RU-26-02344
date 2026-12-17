@@ -1,4 +1,4 @@
-# Name: HAMZA JAWED | Roll No: RU-26-02339 | Unit: 5 | Question: 5.2
+# Name: MUSKAN KUMARI | Roll No: RU-26-02344 | Unit: 5 | Question: 5.2
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt

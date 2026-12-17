@@ -1,4 +1,4 @@
-# Name: HAMZA JAWED | Roll No: RU-26-02339 | Unit: 1 | Question: 1.3
+# Name: MUSKAN KUMARI | Roll No: RU-26-02344 | Unit: 1 | Question: 1.3
 
 n = int(input("Enter number of students: "))
 students_list = []

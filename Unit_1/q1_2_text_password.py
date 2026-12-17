@@ -1,4 +1,4 @@
-# Name: HAMZA JAWED| Roll No: RU-26-02339 | Unit: 1 | Question: 1.2
+# Name: MUSKAN KUMARI| Roll No: RU-26-02344 | Unit: 1 | Question: 1.2
 import re
 
 paragraph = input("Enter a multi-word paragraph: ")

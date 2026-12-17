@@ -1,4 +1,4 @@
-# Name: HAMZA JAWED | Roll No: RU-26-02339 | Unit: 2 | Question: 2.2
+# Name: MUSKAN KUMARI | Roll No: RU-26-02344 | Unit: 2 | Question: 2.2
 
 total_operations = 0  # Global scope counter
 
